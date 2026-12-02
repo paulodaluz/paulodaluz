@@ -1,41 +1,112 @@
-### Hi there 👋, I'm Paulo!
+<h1 align="left">Hi, I'm Paulo da Luz 👋</h1>
 
-<img align="right" alt="GIF" height="400px" src="https://user-images.githubusercontent.com/47355769/162598247-3a600bd4-a5ed-4e90-8b79-8fc719f5e594.png" />
+<p align="left">
+  <b>Software Architect</b> · Node.js · TypeScript · Microservices · Event-driven systems<br/>
+  Architecture consultant at <b>Vivo (Telefônica Brasil)</b> 🇧🇷
+</p>
 
-My name is Paulo da Luz and I'm a Backend developer, Mobile developer and in the future I will be Full Stack developer. At the moment I am focused on the Backend on Node.js (Javascript & Typescript) and Im graduated in computer science at IMED from Passo Fundo / RS - Brazil.
+<p align="left">
+  <a href="https://www.linkedin.com/in/paulo-da-luz/">
+    <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/>
+  </a>
+  <a href="https://github.com/paulodaluz?tab=repositories">
+    <img src="https://img.shields.io/badge/Repositories-181717?style=for-the-badge&logo=github&logoColor=white" alt="Repositories"/>
+  </a>
+  <img src="https://komarev.com/ghpvc/?username=paulodaluz&style=for-the-badge&color=0A66C2&label=PROFILE+VIEWS" alt="Profile views"/>
+</p>
 
-I am currently working in an excellent company in Brazil, where I can build microservices with Node.js (Javascript, Typescript and Nest.js).
-
-I'm looking for my daily evolution, you can not only follow me here on my **[GitHub](https://github.com/paulodaluz)**, but also contribute with it.
-
-## 💁🏻‍♂️ A little summary about me
-
-- 👨🏻‍💻 Programming: Javascript, Typescript, NodeJS, NestJS, Kotlin, VueJS, ReactJS, React Native
-- 💾 Databases: MongoDB, MySQL, Postgres, Redis
-- ⚙️ Others techs: Docker, K8S, Jest, HTML5, CSS3
-- 📚 I’m currently learning and improving: Kotlin, ReactJS and NodeJS
-- 👥 I'm looking to collaborate on the tech communities
-- 👊🏻 I'm looking for people to make collaborative projects, where we can learn and share knowledge
-- 🌎 I'm looking for help to improve my English
-- 💡 Facts about me: I love to play actions games on PS5, Apple devices, to spend time with family and friends and to study
-- 👨🏻‍🎓 Graduated in Science of Computing
 
 <br/>
 
-<p align="center">
-   <img
-      align="center"
-      Height="160"
-      src="https://github-readme-stats.vercel.app/api/top-langs/?username=paulodaluz&layout=compact&theme=github_dark&langs_count=7&hide=HTML"
-    />
-  <img   
-      align="center"
-      height="160" 
-       src="https://github-readme-stats.vercel.app/api?username=paulodaluz&show_icons=true&theme=github_dark&count_private=true&show_icons=true&&include_all_commits=true&hide=issues"
-    />
+## 🧑🏻‍💻 About me
+
+I'm a software architect from **Passo Fundo / RS – Brazil**. I started as a developer building REST APIs
+and microservices with Node.js and NestJS, grew through junior, mid-level and architect roles at
+**Compass UOL**, and since 2022 I've been an **architecture consultant at Vivo (Telefônica Brasil)** —
+designing systems, choosing components, guiding technical strategy and keeping things scalable and secure.
+
+- 🏢 Architecture consultant at **Vivo (Telefônica Brasil)** since 2022
+- 🎓 **MBA in Software Engineering** — FIAP
+- 🎓 **Postgraduate degree in Software Architecture, Data Science & Cybersecurity** — PUCPR
+- 🎓 **B.Sc. in Computer Science** — Atitus (formerly IMED)
+- 🔭 Exploring **AI-assisted development** and developer tooling
+- 🌱 Always learning — architecture, clean code and better ways to ship software
+- 🤝 Open to collaborating on side projects and tech communities
+- 🎮 Off the keyboard: PS5 action games, Apple gadgets, and time with family & friends
+
+<br/>
+
+## 🛠️ Tech stack
+
+**⚙️ Backend**
+
+<p>
+  <img src="https://skillicons.dev/icons?i=nodejs,ts,js,nestjs,express,java,kotlin,python" alt="Backend"/>
 </p>
 
-## 📫 Where can you find me?
+**🎨 Frontend & Mobile** <sub>(React · React Native · Vue.js)</sub>
 
-[![LinkedIn](https://img.shields.io/badge/-LINKEDIN-blue?style=for-the-badge&logo=linkedin)](https://www.linkedin.com/in/paulo-da-luz/)
+<p>
+  <img src="https://skillicons.dev/icons?i=react,vue,html,css" alt="Frontend and mobile"/>
+</p>
 
+**🗄️ Databases**
+
+<p>
+  <img src="https://skillicons.dev/icons?i=postgres,mysql,mongodb,redis,firebase" alt="Databases"/>
+  <img src="https://img.shields.io/badge/Oracle-F80000?style=for-the-badge&logo=oracle&logoColor=white" alt="Oracle"/>
+</p>
+
+**🔗 Architecture, messaging & APIs**
+
+<p>
+  <img src="https://skillicons.dev/icons?i=kafka" alt="Kafka"/>
+  <img src="https://img.shields.io/badge/gRPC-244c5a?style=for-the-badge" alt="gRPC"/>
+  <img src="https://img.shields.io/badge/REST_APIs-0A66C2?style=for-the-badge" alt="REST APIs"/>
+  <img src="https://img.shields.io/badge/Microservices_%2F_SOA-6E40C9?style=for-the-badge" alt="Microservices / SOA"/>
+  <img src="https://img.shields.io/badge/Swagger-85EA2D?style=for-the-badge&logo=swagger&logoColor=black" alt="Swagger"/>
+</p>
+
+**🚢 DevOps & observability**
+
+<p>
+  <img src="https://skillicons.dev/icons?i=docker,kubernetes,jenkins" alt="DevOps"/>
+  <img src="https://img.shields.io/badge/Kibana-005571?style=for-the-badge&logo=kibana&logoColor=white" alt="Kibana"/>
+</p>
+
+**🧪 Testing**
+
+<p>
+  <img src="https://skillicons.dev/icons?i=jest" alt="Jest"/>
+  <img src="https://img.shields.io/badge/TDD-2EA44F?style=for-the-badge" alt="TDD"/>
+  <img src="https://img.shields.io/badge/Supertest-333333?style=for-the-badge" alt="Supertest"/>
+  <img src="https://img.shields.io/badge/Mocha-8D6748?style=for-the-badge&logo=mocha&logoColor=white" alt="Mocha"/>
+  <img src="https://img.shields.io/badge/Chai-A30701?style=for-the-badge&logo=chai&logoColor=white" alt="Chai"/>
+</p>
+
+**🧰 Tools & methodologies**
+
+<p>
+  <img src="https://skillicons.dev/icons?i=git,github,gitlab,npm,yarn,jira" alt="Tools"/>
+  <img src="https://img.shields.io/badge/Scrum-0052CC?style=for-the-badge" alt="Scrum"/>
+  <img src="https://img.shields.io/badge/Kanban-0079BF?style=for-the-badge" alt="Kanban"/>
+</p>
+
+<br/>
+
+## 📊 GitHub stats
+
+<p align="center">
+  <img height="170" src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=paulodaluz&theme=github_dark" alt="GitHub stats"/>
+  <img height="170" src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=paulodaluz&theme=github_dark" alt="Top languages by commit"/>
+</p>
+
+<p align="center">
+  <img src="https://streak-stats.demolab.com/?user=paulodaluz&theme=github-dark-blue&hide_border=true" alt="GitHub streak"/>
+</p>
+
+---
+
+<p align="center">
+  <i>Let's build something great together — feel free to reach out on <a href="https://www.linkedin.com/in/paulo-da-luz/">LinkedIn</a>!</i>
+</p>
